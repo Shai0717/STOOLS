@@ -90,4 +90,4 @@ GUI를 열지 않고 채팅창에서 명령어로 빠르게 세팅하는 방법�
 4. **덮어쓰기 불가 (클릭 액션):** 이미 클릭 액션이 부여된 블록에 새로운 액션을 덮어씌울 수 없습니다. 반드시 **설정 제거(Delete)** 모드로 기존 기능을 지운 후 다시 부여해 주세요.
 
 
-<iframe src="https://github.com/sponsors/Shai0717/card" title="Sponsor Shai0717" height="225" width="600" style="border: 0;"></iframe>
+[![GitHub Sponsors](https://img.shields.io/github/sponsors/Shai0717?style=flat&logo=githubsponsors&color=ea4aaa)](https://github.com/sponsors/Shai0717)
